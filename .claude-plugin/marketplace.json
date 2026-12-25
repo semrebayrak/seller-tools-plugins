@@ -1,0 +1,24 @@
+{
+  "name": "seller-tools",
+  "description": "Free calculators and CSV checks for trading card sellers, teacher-authors and quilt designers.",
+  "owner": {
+    "name": "BlazeApps LLC"
+  },
+  "plugins": [
+    {
+      "name": "cardmargin",
+      "source": "./cardmargin",
+      "description": "Order simulator for trading card sellers. Replay your card sales with a new price floor and shipping policy. See exactly which baskets lose money after fees, postage and stock costs."
+    },
+    {
+      "name": "teachscout",
+      "source": "./teachscout",
+      "description": "Bundle audit for teacher-authors. Trace repeated resources across your TPT catalog, check each discount against unique items and find the next set of lessons to package."
+    },
+    {
+      "name": "quiltproof",
+      "source": "./quiltproof",
+      "description": "Pattern checker for quilt pattern designers. Check yardage, cut counts and seam allowances before your next pattern goes to print. Catch a short strip while it’s still on paper."
+    }
+  ]
+}

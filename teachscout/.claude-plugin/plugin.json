@@ -1,0 +1,12 @@
+{
+  "name": "teachscout",
+  "version": "1.0.0",
+  "description": "Bundle audit for teacher-authors. Trace repeated resources across your TPT catalog, check each discount against unique items and find the next set of lessons to package.",
+  "author": {
+    "name": "BlazeApps LLC"
+  },
+  "homepage": "https://teachscout-tools.vercel.app/connect",
+  "repository": "https://github.com/semrebayrak/seller-tools-plugins",
+  "privacyPolicyUrl": "https://teachscout-tools.vercel.app/privacy",
+  "termsOfServiceUrl": "https://teachscout-tools.vercel.app/terms"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "quiltproof",
+  "version": "1.0.0",
+  "description": "Pattern checker for quilt pattern designers. Check yardage, cut counts and seam allowances before your next pattern goes to print. Catch a short strip while it’s still on paper.",
+  "author": {
+    "name": "BlazeApps LLC"
+  },
+  "homepage": "https://quiltproof-tools.vercel.app/connect",
+  "repository": "https://github.com/semrebayrak/seller-tools-plugins",
+  "privacyPolicyUrl": "https://quiltproof-tools.vercel.app/privacy",
+  "termsOfServiceUrl": "https://quiltproof-tools.vercel.app/terms"
+}

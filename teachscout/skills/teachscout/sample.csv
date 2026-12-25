@@ -1,0 +1,9 @@
+id,title,price,includes,topic,month,units
+A,Word roots,4,,Vocabulary,8,21
+B,Prefixes,3,,Vocabulary,8,13
+C,Suffixes,3,,Vocabulary,9,8
+D,Figurative language,5,,Reading,10,14
+E,Close reading,6,,Reading,10,22
+F,Word parts,5,A|B,Vocabulary,8,9
+G,Word study,6,B|C,Vocabulary,9,4
+H,Full unit,11,F|G,Vocabulary,9,7

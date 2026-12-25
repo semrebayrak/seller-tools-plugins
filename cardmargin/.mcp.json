@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cardmargin": {
+      "type": "http",
+      "url": "https://cardmargin-tools.vercel.app/mcp"
+    }
+  }
+}

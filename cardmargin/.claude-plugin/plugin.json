@@ -1,0 +1,12 @@
+{
+  "name": "cardmargin",
+  "version": "1.0.0",
+  "description": "Order simulator for trading card sellers. Replay your card sales with a new price floor and shipping policy. See exactly which baskets lose money after fees, postage and stock costs.",
+  "author": {
+    "name": "BlazeApps LLC"
+  },
+  "homepage": "https://cardmargin-tools.vercel.app/connect",
+  "repository": "https://github.com/semrebayrak/seller-tools-plugins",
+  "privacyPolicyUrl": "https://cardmargin-tools.vercel.app/privacy",
+  "termsOfServiceUrl": "https://cardmargin-tools.vercel.app/terms"
+}

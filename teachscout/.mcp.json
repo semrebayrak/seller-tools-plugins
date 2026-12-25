@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "teachscout": {
+      "type": "http",
+      "url": "https://teachscout-tools.vercel.app/mcp"
+    }
+  }
+}

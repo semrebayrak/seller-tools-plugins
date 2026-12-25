@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quiltproof": {
+      "type": "http",
+      "url": "https://quiltproof-tools.vercel.app/mcp"
+    }
+  }
+}
