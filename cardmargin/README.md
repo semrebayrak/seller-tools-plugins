@@ -1,6 +1,6 @@
 ## [CardMargin](https://cardmargin-tools.vercel.app)
 
-Order simulator for trading card sellers. Replay your card sales with a new price floor and shipping policy. See exactly which baskets lose money after fees, postage and stock costs.
+Estimate TCGplayer fees, compare trading card price floors and find orders that lose money after postage.
 
 Install with `/plugin install cardmargin@seller-tools` or [download the standalone skill](https://cardmargin-tools.vercel.app/download).
 
@@ -11,4 +11,8 @@ Install with `/plugin install cardmargin@seller-tools` or [download the standalo
 
 [Setup](https://cardmargin-tools.vercel.app/connect) · [Method](https://cardmargin-tools.vercel.app/method) · [Privacy](https://cardmargin-tools.vercel.app/privacy) · [Terms](https://cardmargin-tools.vercel.app/terms)
 
-For an offline example run `node skills/cardmargin/analyze.cjs skills/cardmargin/sample.csv` in this folder. The MCP connector sends supplied arguments to the remote server. Use anonymous data only.
+### Try this example
+
+I sell a card for $4 plus $1.49 shipping. Tax is $0.32, the card cost $1.80 and mailing costs $1.10. What do I keep?
+
+The connector sends the supplied arguments to the remote server. Use anonymous data only. No account is required. The separate offline ZIP runs with Node.js 20 or newer.

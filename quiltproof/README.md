@@ -1,6 +1,6 @@
 ## [QuiltProof](https://quiltproof-tools.vercel.app)
 
-Pattern checker for quilt pattern designers. Check yardage, cut counts and seam allowances before your next pattern goes to print. Catch a short strip while it’s still on paper.
+Calculate quilt backing, binding and fabric yardage and flag missing pieces or seam errors in rectangular cutting plans.
 
 Install with `/plugin install quiltproof@seller-tools` or [download the standalone skill](https://quiltproof-tools.vercel.app/download).
 
@@ -12,4 +12,8 @@ Install with `/plugin install quiltproof@seller-tools` or [download the standalo
 
 [Setup](https://quiltproof-tools.vercel.app/connect) · [Method](https://quiltproof-tools.vercel.app/method) · [Privacy](https://quiltproof-tools.vercel.app/privacy) · [Terms](https://quiltproof-tools.vercel.app/terms)
 
-For an offline example run `node skills/quiltproof/analyze.cjs skills/quiltproof/sample.csv` in this folder. The MCP connector sends supplied arguments to the remote server. Use anonymous data only.
+### Try this example
+
+How many 2.5-inch binding strips do I need for a 60 by 78 inch quilt, 40 inches usable width and a 12-inch tail?
+
+The connector sends the supplied arguments to the remote server. Use anonymous data only. No account is required. The separate offline ZIP runs with Node.js 20 or newer.

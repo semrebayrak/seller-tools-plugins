@@ -1,6 +1,6 @@
 ## [TeachScout](https://teachscout-tools.vercel.app)
 
-Bundle audit for teacher-authors. Trace repeated resources across your TPT catalog, check each discount against unique items and find the next set of lessons to package.
+Find repeated resources in TPT bundles, price classroom materials and compare Basic and Exclusive seller earnings.
 
 Install with `/plugin install teachscout@seller-tools` or [download the standalone skill](https://teachscout-tools.vercel.app/download).
 
@@ -11,4 +11,8 @@ Install with `/plugin install teachscout@seller-tools` or [download the standalo
 
 [Setup](https://teachscout-tools.vercel.app/connect) · [Method](https://teachscout-tools.vercel.app/method) · [Privacy](https://teachscout-tools.vercel.app/privacy) · [Terms](https://teachscout-tools.vercel.app/terms)
 
-For an offline example run `node skills/teachscout/analyze.cjs skills/teachscout/sample.csv` in this folder. The MCP connector sends supplied arguments to the remote server. Use anonymous data only.
+### Try this example
+
+What would I earn from 50 single-item orders of a $4 worksheet at a 77.5% Exclusive rate versus Basic?
+
+The connector sends the supplied arguments to the remote server. Use anonymous data only. No account is required. The separate offline ZIP runs with Node.js 20 or newer.

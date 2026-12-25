@@ -1,7 +1,7 @@
 {
   "name": "quiltproof",
-  "version": "1.0.0",
-  "description": "Pattern checker for quilt pattern designers. Check yardage, cut counts and seam allowances before your next pattern goes to print. Catch a short strip while it’s still on paper.",
+  "version": "1.1.0",
+  "description": "Calculate quilt backing, binding and fabric yardage and flag missing pieces or seam errors in rectangular cutting plans.",
   "author": {
     "name": "BlazeApps LLC"
   },

@@ -1,7 +1,7 @@
 {
   "name": "teachscout",
-  "version": "1.0.0",
-  "description": "Bundle audit for teacher-authors. Trace repeated resources across your TPT catalog, check each discount against unique items and find the next set of lessons to package.",
+  "version": "1.1.0",
+  "description": "Find repeated resources in TPT bundles, price classroom materials and compare Basic and Exclusive seller earnings.",
   "author": {
     "name": "BlazeApps LLC"
   },

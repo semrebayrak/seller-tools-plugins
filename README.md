@@ -1,12 +1,12 @@
 # Seller tools for Claude Code
 
-Three free plugins by BlazeApps LLC. Each includes an offline Node.js 20+ CSV skill and a remote read-only MCP connector. No marketplace credentials or billing information are required.
+Three free plugins by BlazeApps LLC. Each includes a workflow skill and a remote read-only MCP connector. The standalone downloads include an offline Node.js 20+ CSV runner. No marketplace credentials or billing information are required.
 
 Add the collection once with `/plugin marketplace add semrebayrak/seller-tools-plugins` and choose a plugin below.
 
 ## [CardMargin](https://cardmargin-tools.vercel.app)
 
-Order simulator for trading card sellers. Replay your card sales with a new price floor and shipping policy. See exactly which baskets lose money after fees, postage and stock costs.
+Estimate TCGplayer fees, compare trading card price floors and find orders that lose money after postage.
 
 Install with `/plugin install cardmargin@seller-tools` or [download the standalone skill](https://cardmargin-tools.vercel.app/download).
 
@@ -19,7 +19,7 @@ Install with `/plugin install cardmargin@seller-tools` or [download the standalo
 
 ## [TeachScout](https://teachscout-tools.vercel.app)
 
-Bundle audit for teacher-authors. Trace repeated resources across your TPT catalog, check each discount against unique items and find the next set of lessons to package.
+Find repeated resources in TPT bundles, price classroom materials and compare Basic and Exclusive seller earnings.
 
 Install with `/plugin install teachscout@seller-tools` or [download the standalone skill](https://teachscout-tools.vercel.app/download).
 
@@ -32,7 +32,7 @@ Install with `/plugin install teachscout@seller-tools` or [download the standalo
 
 ## [QuiltProof](https://quiltproof-tools.vercel.app)
 
-Pattern checker for quilt pattern designers. Check yardage, cut counts and seam allowances before your next pattern goes to print. Catch a short strip while it’s still on paper.
+Calculate quilt backing, binding and fabric yardage and flag missing pieces or seam errors in rectangular cutting plans.
 
 Install with `/plugin install quiltproof@seller-tools` or [download the standalone skill](https://quiltproof-tools.vercel.app/download).
 

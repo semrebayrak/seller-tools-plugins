@@ -8,17 +8,17 @@
     {
       "name": "cardmargin",
       "source": "./cardmargin",
-      "description": "Order simulator for trading card sellers. Replay your card sales with a new price floor and shipping policy. See exactly which baskets lose money after fees, postage and stock costs."
+      "description": "Estimate TCGplayer fees, compare trading card price floors and find orders that lose money after postage."
     },
     {
       "name": "teachscout",
       "source": "./teachscout",
-      "description": "Bundle audit for teacher-authors. Trace repeated resources across your TPT catalog, check each discount against unique items and find the next set of lessons to package."
+      "description": "Find repeated resources in TPT bundles, price classroom materials and compare Basic and Exclusive seller earnings."
     },
     {
       "name": "quiltproof",
       "source": "./quiltproof",
-      "description": "Pattern checker for quilt pattern designers. Check yardage, cut counts and seam allowances before your next pattern goes to print. Catch a short strip while it’s still on paper."
+      "description": "Calculate quilt backing, binding and fabric yardage and flag missing pieces or seam errors in rectangular cutting plans."
     }
   ]
 }

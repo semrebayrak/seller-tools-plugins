@@ -1,7 +1,7 @@
 {
   "name": "cardmargin",
-  "version": "1.0.0",
-  "description": "Order simulator for trading card sellers. Replay your card sales with a new price floor and shipping policy. See exactly which baskets lose money after fees, postage and stock costs.",
+  "version": "1.1.0",
+  "description": "Estimate TCGplayer fees, compare trading card price floors and find orders that lose money after postage.",
   "author": {
     "name": "BlazeApps LLC"
   },
