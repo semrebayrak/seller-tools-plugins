@@ -11,8 +11,10 @@ Install with `/plugin install teachscout@seller-tools` or [download the standalo
 
 [Setup](https://teachscout-tools.vercel.app/connect) · [Method](https://teachscout-tools.vercel.app/method) · [Privacy](https://teachscout-tools.vercel.app/privacy) · [Terms](https://teachscout-tools.vercel.app/terms)
 
-### Try this example
+### Example requests
 
-What would I earn from 50 single-item orders of a $4 worksheet at a 77.5% Exclusive rate versus Basic?
+- What would I earn from 50 single-item orders of a $4 worksheet at a 77.5% Exclusive rate versus Basic?
+- How much should eight resources worth $35 cost with a 25% bundle discount?
+- How much per sale recovers six hours at $25 per hour over 40 sales with a 55% payout and $0.30 fee?
 
 The connector sends the supplied arguments to the remote server. Use anonymous data only. No account is required. The separate offline ZIP runs with Node.js 20 or newer.

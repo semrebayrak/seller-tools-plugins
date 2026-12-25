@@ -1,6 +1,18 @@
 {
   "name": "cardmargin",
-  "version": "1.1.0",
+  "version": "1.1.1",
+  "displayName": "CardMargin",
+  "supportUrl": "https://github.com/semrebayrak/seller-tools-plugins/issues",
+  "documentationUrl": "https://cardmargin-tools.vercel.app/connect",
+  "keywords": [
+    "tcgplayer",
+    "trading-cards",
+    "card-sellers",
+    "shipping",
+    "profit-margin",
+    "fees",
+    "price-floor"
+  ],
   "description": "Estimate TCGplayer fees, compare trading card price floors and find orders that lose money after postage.",
   "author": {
     "name": "BlazeApps LLC"
